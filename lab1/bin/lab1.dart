@@ -24,39 +24,73 @@ void main() {
   // print('$language: $score');
 
 
-  final int releaseYear = 2011;
-  const double pi = 3.14159;
-  const String appName = 'Lab1';
-  final int startYear = 2026;
-  print('$appName started in $startYear');
+  // final int releaseYear = 2011;
+  // const double pi = 3.14159;
+  // const String appName = 'Lab1';
+  // final int startYear = 2026;
+  // print('$appName started in $startYear');
 
 
-  String? city = null; // nullable — может быть null
+  // String? city = null; // nullable — может быть null
 
-  print(city?.toUpperCase());
+  // print(city?.toUpperCase());
 
-  String? nickname = null;
-  String display = nickname ?? 'Аноним'; // если null — использовать 'Аноним'
-  print(display);
+  // String? nickname = null;
+  // String display = nickname ?? 'Аноним'; // если null — использовать 'Аноним'
+  // print(display);
 
-  List<String> fruits = ['яблоко', 'банан', 'груша'];
-  fruits.add('апельсин');
-  print(fruits[0]);
-  print(fruits.length);
+  // List<String> fruits = ['яблоко', 'банан', 'груша'];
+  // fruits.add('апельсин');
+  // print(fruits[0]);
+  // print(fruits.length);
 
 
-  Map<String, dynamic> person = {'name': 'Олеся', 'age': 20};
-  print(person['name']);
-  person['city'] = 'Волжский';
+  // Map<String, dynamic> person = {'name': 'Олеся', 'age': 20};
+  // print(person['name']);
+  // person['city'] = 'Волжский';
 
-  Set<int> ids = {1, 2, 3, 2, 1};
-  print(ids); 
-  print(ids.length); 
+  // Set<int> ids = {1, 2, 3, 2, 1};
+  // print(ids); 
+  // print(ids.length); 
 
-  List<String> fruits2 = ['яблоко', 'банан', 'груша'];
-  for (var fruit in fruits2) {
-    print(fruit);
+  // List<String> fruits2 = ['яблоко', 'банан', 'груша'];
+  // for (var fruit in fruits2) {
+  //   print(fruit);
+  // }
+
+
+  print(greet('Артём'));
+  print(greet('Мария'));
+  print(square(4));
+  print(half(9));
+
+
+  describePet(name: 'Барсик', age: 3);
+  describePet(name: 'Шарик', species: 'пёс');
+
+  print(repeat('ха')); 
+  print(repeat('ха', 3));
+
+
+}
+
+
+
+String greet(String name) => 'Привет, $name!';
+int square(int x) => x * x;
+double half(double x) => x / 2;
+
+
+void describePet({required String name, String species = 'кот', int age = 0}) {
+  print('$name - $species, возраст $age');
+}
+
+
+
+String repeat(String text, [int times = 2]) {
+  String result = '';
+  for (int i = 0; i < times; i++) {
+    result += text;
   }
-
-
+  return result;
 }
