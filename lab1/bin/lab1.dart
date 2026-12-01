@@ -1,25 +1,62 @@
 void main() {
-  String name = 'Олеся';
-  int age = 20;
-  double height = 1.75;
-  bool isStudent = true;
-  print(name);
-  print(age);
-  print(height);
-  print(isStudent);
+  // String name = 'Олеся';
+  // int age = 20;
+  // double height = 1.75;
+  // bool isStudent = true;
+  // print(name);
+  // print(age);
+  // print(height);
+  // print(isStudent);
 
 
 
 
-  print('Привет, $name! Тебе $age лет.');
-  print('Через 5 лет тебе будет ${age + 5} лет.');
-  print('Рост: ${height} м, студент: $isStudent');
+  // print('Привет, $name! Тебе $age лет.');
+  // print('Через 5 лет тебе будет ${age + 5} лет.');
+  // print('Рост: ${height} м, студент: $isStudent');
 
 
-  var count = 0; // Dart выводит: int
-  var title = 'Dart'; // Dart выводит: String
+  // var count = 0; // Dart выводит: int
+  // var title = 'Dart'; // Dart выводит: String
 
-  var score = 95;
-  var language = 'Dart';
-  print('$language: $score');
+  // var score = 95;
+  // var language = 'Dart';
+  // print('$language: $score');
+
+
+  final int releaseYear = 2011;
+  const double pi = 3.14159;
+  const String appName = 'Lab1';
+  final int startYear = 2026;
+  print('$appName started in $startYear');
+
+
+  String? city = null; // nullable — может быть null
+
+  print(city?.toUpperCase());
+
+  String? nickname = null;
+  String display = nickname ?? 'Аноним'; // если null — использовать 'Аноним'
+  print(display);
+
+  List<String> fruits = ['яблоко', 'банан', 'груша'];
+  fruits.add('апельсин');
+  print(fruits[0]);
+  print(fruits.length);
+
+
+  Map<String, dynamic> person = {'name': 'Олеся', 'age': 20};
+  print(person['name']);
+  person['city'] = 'Волжский';
+
+  Set<int> ids = {1, 2, 3, 2, 1};
+  print(ids); 
+  print(ids.length); 
+
+  List<String> fruits2 = ['яблоко', 'банан', 'груша'];
+  for (var fruit in fruits2) {
+    print(fruit);
+  }
+
+
 }
